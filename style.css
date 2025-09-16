@@ -1,0 +1,97 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif, Times, serif;
+    background-color: #4e5255;
+    margin: 0px;
+    padding: 20px;
+}
+/*/Responsividade smartphones */
+@media screen and (max-width: 600px ) {
+    .flex-container{
+      flex-direction: column;
+        justify-content: center;
+        align-items: stretch;
+    }
+    }
+    /*Responsividade Tablets*/
+    @media only screen and (min-width: 750px) {
+         .flex-container{
+      flex-direction: column;
+        justify-content: center;
+        align-items: stretch;
+    }
+}
+    /*Responsividade PC*/
+    @media only screen and (min-width: 1200px) {
+         .flex-container{
+      flex-direction: column;
+        justify-content: center;
+        align-items: stretch;
+    }
+}
+.text{
+    color: #a7f3d0;
+    text-align: center;
+    text-decoration: double;
+  
+}
+/*Flex-container*/
+.flex-container {
+display: flex;
+flex-direction:row;
+justify-content:space-between;
+align-items: center;
+flex-wrap: wrap;
+background-color:#0E719A;
+padding: 15px;
+border-radius: 118px;
+}
+
+/*Flex-container2*/
+.flex-container2{
+display: flex;
+flex-direction: row;
+justify-content: space-around;
+align-items: center;
+flex-wrap: wrap;
+background-color:#053D58;
+padding: 10px;
+border-radius: 122px;
+}
+/*Flex-container3 ,modelo para coluna*/
+.flex-container3{
+display: flex;
+flex-direction: column;
+justify-content: space-around;
+align-items: center;
+flex-wrap: wrap;
+background: #b86e06;
+padding: 30px;
+border-radius: 122px;
+border-style: double;
+border-width: 20px;
+}
+
+.flex-container4 {
+  display: flex;
+  height: 300px;
+  padding: 30px;
+  flex-wrap: wrap;
+  align-items: stretch;
+  background: #f5f5f5;
+  border-width: 20px;
+  border-style: double;
+  border-radius: 122px;
+  
+}
+/*flex para item*/
+.flex-item{
+    background: color #be8dbe;
+    color: rgb(7, 1, 2);
+    padding: 18px;
+    margin: 10px;
+    position: center;
+    border-radius: 40px;
+    text-align: center;
+    font-size: 18px;
+    flex: 1;
+}
